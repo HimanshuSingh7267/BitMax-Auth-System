@@ -1,6 +1,4 @@
 # Environment variables
-.env
-.env.*
 !.env.example
 backend/.env
 backend/.env.*
@@ -27,5 +25,5 @@ frontend/dist/
 # OS & Editor files
 .DS_Store
 Thumbs.db
-.vscode/
 .idea/
+config.bat
